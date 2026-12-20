@@ -2,7 +2,7 @@ import { type Page, expect } from '@playwright/test';
 import path from 'node:path';
 
 export const SAMPLE_SONY_JPG = path.join(
-  __dirname,
+  import.meta.dirname,
   'fixtures',
   'sample-sony.jpg'
 );
